@@ -90,9 +90,11 @@ a{color:var(--gold-soft);text-decoration:none}
 .wrap{max-width:700px;margin:0 auto;padding:0 20px}
 .topband{background:var(--ink);border-bottom:1px solid var(--gold);padding:12px 0}
 .logo{display:flex;align-items:center;justify-content:center;gap:10px}
-.logo svg{width:30px;height:30px}
+.logo svg{width:40px;height:40px}
 .logo span{font-family:Georgia,serif;font-size:17px;letter-spacing:.06em;color:#241f18}
 .logo span b{font-weight:normal;color:#8a6a1f}
+.logo .name{display:flex;flex-direction:column;align-items:center;line-height:1.1}
+.logo .min{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:10px;letter-spacing:.55em;padding-left:.55em;color:#8a6a1f;margin-top:3px}
 .hero{text-align:center;padding:48px 0 36px}
 .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
 h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(30px,7vw,44px);line-height:1.2;margin-bottom:18px}
@@ -161,7 +163,7 @@ def head(title, desc, url, image, jsonld):
 <style>{CSS}</style>
 </head>
 <body>
-<div class="topband"><a class="logo" href="/">{LOGO}<span>Know God <b>Better</b></span></a></div>
+<div class="topband"><a class="logo" href="/">{LOGO}<span class="name"><span>Know God <b>Better</b></span><small class="min">MINISTRIES</small></span></a></div>
 """
 
 
