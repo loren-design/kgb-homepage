@@ -41,7 +41,7 @@ def load_glossary(app_html):
 
 
 def slugify(word):
-    s = word.lower().replace("&", "and")
+    s = word.lower().replace("&", "and").replace("'", "").replace("\u2019", "")
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
     return s
 
