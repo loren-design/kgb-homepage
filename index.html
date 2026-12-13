@@ -129,9 +129,9 @@ section{padding:48px 0;border-top:1px solid var(--line)}
 .pill:hover{border-style:solid;box-shadow:0 0 16px rgba(201,162,75,.25)}
 .pill-flare{border-color:var(--flare);color:var(--flare)}
 .pill-flare:hover{box-shadow:0 0 16px rgba(255,107,53,.28)}
-.panicbtn{display:block;margin:14px auto 2px;width:fit-content;background:var(--flare);color:#fff8ee;font-family:Georgia,serif;font-weight:bold;letter-spacing:.08em;font-size:14px;padding:11px 26px;border-radius:999px;box-shadow:0 3px 0 #7c2d0c,0 0 18px rgba(255,107,53,.45);text-align:center}
+.panicbtn{display:block;margin:14px auto 2px;width:fit-content;background:var(--flare);color:#fff8ee;font-family:Georgia,serif;font-weight:bold;letter-spacing:.02em;font-size:15px;padding:11px 26px;border-radius:999px;box-shadow:0 3px 0 #7c2d0c,0 0 18px rgba(255,107,53,.45);text-align:center}
 .door-flare:hover .panicbtn{box-shadow:0 3px 0 #7c2d0c,0 0 28px rgba(255,107,53,.65)}
-.praynowbtn{display:block;margin:14px auto 2px;width:fit-content;background:#e3b654;color:#241f18;font-family:Georgia,serif;font-weight:bold;letter-spacing:.08em;font-size:14px;padding:11px 26px;border-radius:999px;box-shadow:0 3px 0 #8a6a1f,0 0 18px rgba(227,182,84,.5);text-align:center}
+.praynowbtn{display:block;margin:14px auto 2px;width:fit-content;background:#e3b654;color:#241f18;font-family:Georgia,serif;font-weight:bold;letter-spacing:.02em;font-size:15px;padding:11px 26px;border-radius:999px;box-shadow:0 3px 0 #8a6a1f,0 0 18px rgba(227,182,84,.5);text-align:center}
 .door-pray:hover .praynowbtn{box-shadow:0 3px 0 #8a6a1f,0 0 28px rgba(227,182,84,.7)}
 .doortop{display:flex;align-items:center;gap:10px;margin-bottom:8px}
 .doortop .ic{margin-bottom:0;flex-shrink:0}
@@ -174,7 +174,7 @@ section{padding:48px 0;border-top:1px solid var(--line)}
 .steps3 li::before{content:counter(s);position:absolute;left:0;top:16px;width:32px;height:32px;border-radius:50%;border:1px solid #8a6a1f;background:rgba(201,162,75,.12);color:#8a6a1f;font-family:Georgia,serif;display:flex;align-items:center;justify-content:center}
 .steps3 b{font-family:Georgia,serif;font-weight:normal;color:#8a6a1f;font-size:18px;display:block}
 @media (prefers-reduced-motion:reduce){.steps3{animation:none}}
-.finalbtn{display:block;width:fit-content;margin:24px auto 18px;background:#e3b654;color:#241f18;font-family:Georgia,serif;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;font-size:15px;padding:13px 34px;border-radius:999px;box-shadow:0 3px 0 #8a6a1f}
+.finalbtn{display:block;width:fit-content;margin:24px auto 18px;background:#e3b654;color:#241f18;font-family:Georgia,serif;font-weight:bold;letter-spacing:.02em;font-size:15px;padding:13px 34px;border-radius:999px;box-shadow:0 3px 0 #8a6a1f}
 .creamband .quietlinks{text-align:center;font-family:Georgia,serif;font-size:15px}
 .creamband .quietlinks a{white-space:nowrap;color:#8a6a1f;border-bottom:1px dotted #8a6a1f}
 .readmore{background:none;border:none;font-family:Georgia,serif;font-size:15px;color:var(--gold-soft);cursor:pointer;padding:2px 0;border-bottom:1px dotted var(--gold);margin:2px 0 6px}
@@ -215,7 +215,7 @@ footer nav a:hover{color:var(--gold-soft)}
 .doors.compact .ic{display:none}
 
 /* FADE-UP on scroll */
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.reveal{opacity:1;transform:none}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.plandetail{transition:none}}
 
@@ -276,14 +276,14 @@ p.eyebrow,.guide p.eyebrow,.success p.eyebrow,#ask .question{font-size:13px;lett
       <p class="question">What do you need right now?</p>
       <div class="doors">
         <a class="door door-pray" href="https://pray.knowgodbetter.org">
-          <div class="doortop"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 3v10"/><path d="M8 7c0-2.2 1.8-4 4-4s4 1.8 4 4"/><path d="M5 12a7 7 0 0 0 14 0"/><path d="M12 17v4M8 21h8"/></svg><h2>Help me pray</h2></div>
+          <div class="doortop"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 3v10"/><path d="M8 7c0-2.2 1.8-4 4-4s4 1.8 4 4"/><path d="M5 12a7 7 0 0 0 14 0"/><path d="M12 17v4M8 21h8"/></svg><h2>Don't Know What To Say ToSay To God?</h2>nbsp;God?</h2></div>
           <p>Jesus called God &ldquo;Father.&rdquo; You can too. Pray out loud, with a real voice praying beside you.</p>
-          <span class="praynowbtn">PRAY NOW</span>
+          <span class="praynowbtn">Pray With Me</span>
         </a>
         <a class="door door-flare" href="https://help.knowgodbetter.org">
-          <div class="doortop"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 2v5M12 17v5M2 12h5M17 12h5M5 5l3.5 3.5M15.5 15.5 19 19M19 5l-3.5 3.5M8.5 15.5 5 19"/><circle cx="12" cy="12" r="2.5"/></svg><h2>Pray for me</h2></div>
+          <div class="doortop"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M12 2v5M12 17v5M2 12h5M17 12h5M5 5l3.5 3.5M15.5 15.5 19 19M19 5l-3.5 3.5M8.5 15.5 5 19"/><circle cx="12" cy="12" r="2.5"/></svg><h2>Can't Pray Right Now? WeWe Will.</h2>nbsp;Will.</h2></div>
           <p>No name. No account. Real people pray for you.</p>
-          <span class="panicbtn">PANIC BUTTON</span>
+          <span class="panicbtn">Send A Flare</span>
         </a>
       </div>
       <p class="free">Free. Anonymous. No signup.</p>
@@ -323,8 +323,8 @@ p.eyebrow,.guide p.eyebrow,.success p.eyebrow,#ask .question{font-size:13px;lett
     <p class="eyebrow">Stop guessing</p>
     <h2 class="sechead">You belong in the house.</h2>
     <p>Most people spend years wondering if God is mad at them. You don't have to. You were adopted, not put on probation. Start living like it.</p>
-    <a class="finalbtn" href="https://pray.knowgodbetter.org">Pray now</a>
-    <p class="quietlinks"><a href="/words/">What it really means</a> &middot; <a href="https://pray.knowgodbetter.org#saved">Am I really saved?</a> &middot; <a href="https://help.knowgodbetter.org">I need prayer now</a></p>
+    <a class="finalbtn" href="https://pray.knowgodbetter.org">Pray With Me</a>
+    <p class="quietlinks"><a href="/words/">What it really means</a> &middot; <a href="https://pray.knowgodbetter.org#saved">Am I really saved?</a> &middot; <a href="https://help.knowgodbetter.org">Send A Flare</a></p>
     <!-- TEACHINGS SPOT: add "Teachings" to the quiet links when teachings have a home -->
   </div>
 </section>
